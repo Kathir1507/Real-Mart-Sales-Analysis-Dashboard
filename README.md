@@ -1,6 +1,6 @@
 # Real Mart Sales Analysis Dashboard
 
-An interactive Power BI dashboard designed to track, analyze, and visualize retail sales performance, order volume, customer payment behavior, and regional demand for Real Mart. Built by Prathish Deivendiran, this project covers the complete business intelligence workflow—from raw data preparation and DAX modeling to cloud deployment and stakeholder collaboration.
+An interactive Power BI dashboard designed to track, analyze, and visualize retail sales performance, order volume, customer payment behavior, and regional demand for Real Mart. This project covers the complete business intelligence workflow—from raw data preparation and DAX modeling to cloud deployment and stakeholder collaboration.
 
 
 
@@ -47,5 +47,4 @@ The executive summary banner tracks four core business metrics across the datase
 
 * **Practice Datasets:** The raw source data files are included in this repository for anyone looking to replicate the dashboard, inspect the data model, or practice Power BI development.
 
-## Getting Started
 
